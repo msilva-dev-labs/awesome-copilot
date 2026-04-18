@@ -67,17 +67,6 @@ All agent files (`*.agent.md`) and instruction files (`*.instructions.md`) must 
 - Asset files should be reasonably sized (under 5MB per file)
 - Skills follow the [Agent Skills specification](https://agentskills.io/specification)
 
-#### Hook Folders (hooks/*/README.md)
-- Each hook is a folder containing a `README.md` file with frontmatter
-- README.md must have `name` field (human-readable name)
-- README.md must have `description` field (wrapped in single quotes, not empty)
-- Must include a `hooks.json` file with hook configuration (hook events extracted from this file)
-- Folder names should be lower case with words separated by hyphens
-- Can include bundled assets (scripts, utilities, configuration files)
-- Bundled scripts should be referenced in the README.md and hooks.json
-- Follow the [GitHub Copilot hooks specification](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/coding-agent/use-hooks)
-- Optionally includes `tags` field for categorization
-
 #### Workflow Files (workflows/*.md)
 - Each workflow is a standalone `.md` file in the `workflows/` directory
 - Must have `name` field (human-readable name)
