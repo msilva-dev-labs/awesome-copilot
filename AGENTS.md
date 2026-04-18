@@ -2,17 +2,6 @@
 
 ## Project Overview
 
-The Awesome GitHub Copilot repository is a community-driven collection of custom agents and instructions designed to enhance GitHub Copilot experiences across various domains, languages, and use cases. The project includes:
-
-- **Agents** - Specialized GitHub Copilot agents that integrate with MCP servers
-- **Instructions** - Coding standards and best practices applied to specific file patterns
-- **Skills** - Self-contained folders with instructions and bundled resources for specialized tasks
-- **Hooks** - Automated workflows triggered by specific events during development
-- **Workflows** - [Agentic Workflows](https://github.github.com/gh-aw) for AI-powered repository automation in GitHub Actions
-- **Plugins** - Installable packages that group related agents, commands, and skills around specific themes
-
-## Repository Structure
-
 ```
 .
 ├── agents/           # Custom GitHub Copilot agent definitions (.agent.md files)
